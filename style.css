@@ -23,7 +23,12 @@ body {
     height: 700px;
     margin: 0;
     font-size: 1.3rem;
-}
+    }
+
+    main{
+      max-width: 80%;
+    }
+    
 .p-titulo{
   font-family: "Mogra", system-ui;
   align-items: center;
