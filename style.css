@@ -20,13 +20,13 @@ body {
     justify-content: center;
     align-items: center;
     text-align: center;
-    height: 700px;
+    height: 800px;
     margin: 0;
     font-size: 1.3rem;
     }
 
     main{
-      max-width: 80%;
+      max-width: 90%;
     }
 
 .p-titulo{
@@ -57,14 +57,6 @@ button:hover{
 }
 
 
-
-button:hover{
-    background-color: #edf37d;
-    color: black;
-    border: solid 4px #64A712;
-    border-radius: 15px;
-}
-
 .passo{
   display: none;
 }
@@ -74,7 +66,7 @@ button:hover{
 }
 
 img{
-  width: 400px;
+  height: 400px;
 }
 
 footer{
@@ -84,4 +76,5 @@ footer{
     position: fixed;
     width: 100%;
     font-size: xx-small;
+    display: flex;
 }
